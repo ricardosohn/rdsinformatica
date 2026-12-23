@@ -1,16 +1,21 @@
-# company_page
+# rdsinformatica.com.br
 
-The app responsible for the company page of my own company, RDS Informática
+Site da RDS Informática, publicado pelo GitHub Pages em https://www.rdsinformatica.com.br/.
+HTML e CSS puros: sem build, sem dependências, sem scripts de terceiros.
 
-## Getting Started
+```
+index.html                  página da empresa
+lucrometro/index.html       página do Lucrômetro (extensão para Chrome)
+lucrometro/privacidade.html política de privacidade (URL exigida pela Chrome Web Store)
+assets/site.css             estilo de todas as páginas
+assets/logo.svg             logo e favicon
+404.html                    página de erro
+CNAME                       domínio do GitHub Pages
+robots.txt, sitemap.xml     para buscadores
+```
 
-This project is a starting point for a Flutter application.
+Ver localmente: `npx serve .` (ou qualquer servidor estático) e abra http://localhost:3000.
+Os links são absolutos (`/assets/...`), então abrir o arquivo direto no navegador não carrega o CSS.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Publicar: commit e push na `master`. Depois de lançar o Lucrômetro na Chrome Web Store, troque o
+botão "Em breve na Chrome Web Store" em `lucrometro/index.html` pelo link da loja.
