@@ -26,7 +26,7 @@
     <h1>Política de privacidade do Lucrômetro</h1>
     <p class="updated">Atualizada em 23 de dezembro de 2026</p>
 
-    <p class="box"><b>Resumo:</b> a extensão calcula tudo no seu navegador. Ela não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios e não envia para lugar nenhum o que você vê no Mercado Livre; só fala com o nosso servidor para validar a chave Pro. Quem assina o Pro pode, se quiser, entrar no painel web e conectar a conta do Mercado Livre: aí importamos as suas vendas, só para leitura e sem dados dos compradores, para calcular o lucro de cada uma. Desconectar apaga tudo o que foi importado.</p>
+    <p class="box"><b>Resumo:</b> a extensão calcula tudo no seu navegador. Ela não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios e não envia para lugar nenhum o que você vê no Mercado Livre; só fala com o nosso servidor para validar a chave Pro e, se você ligar, para sincronizar os custos dos anúncios com o painel. Quem assina o Pro pode, se quiser, entrar no painel web e conectar a conta do Mercado Livre: aí importamos as suas vendas, só para leitura e sem dados dos compradores, para calcular o lucro de cada uma. Desconectar apaga tudo o que foi importado.</p>
 
     <h2>Quem é o responsável</h2>
     <p>O Lucrômetro é uma extensão para Google Chrome da <b>RDS Informática</b>, de Joinville (SC), que é a controladora dos dados descritos aqui. Contato para qualquer assunto de privacidade: <a href="mailto:suporte@rdsinformatica.com.br">suporte@rdsinformatica.com.br</a>.</p>
@@ -57,6 +57,7 @@
         <tr><td>Você ativa a chave Pro, e a cada poucos dias depois disso</td><td>A chave e o identificador aleatório da instalação</td><td>Confirmar que a chave é válida e limitar o uso a 3 navegadores</td></tr>
         <tr><td>Você clica em “Remover licença deste navegador”</td><td>A chave e o identificador da instalação</td><td>Liberar a vaga desse navegador</td></tr>
         <tr><td>Você usa “Perdeu a chave?”</td><td>O e-mail que você digitou</td><td>Reenviar a chave para esse e-mail, se houver uma compra com ele</td></tr>
+        <tr><td>Você liga “Sincronizar custos com o painel” na Planilha de custos (Pro, opcional); depois, quando um custo muda, a cada 6 horas e quando você clica em “Sincronizar agora”</td><td>A chave, o identificador da instalação e, de cada anúncio em que você informou um custo, o código do anúncio, o custo e quando ele foi informado</td><td>Levar os seus custos para o painel e trazer os do painel para a calculadora. O servidor só guarda os custos de anúncios que aparecem nas vendas importadas da sua conta do Mercado Livre e descarta os outros (por exemplo, de concorrentes)</td></tr>
       </tbody>
     </table>
     <p>O servidor de licenças roda na Cloudflare. Como qualquer serviço na internet, ela registra dados técnicos das requisições (como endereço IP e horário) em logs mantidos por poucos dias, usados para segurança e para corrigir erros.</p>
@@ -71,7 +72,7 @@
       <li>itens: código do anúncio, título, variação, SKU, quantidade, preço, tarifa de venda e tipo de anúncio;</li>
       <li>envio: o número e quanto você pagou de frete.</li>
     </ul>
-    <p>Para calcular o lucro, o painel também guarda o que <b>você</b> informa nele: o custo de cada anúncio (digitado ou importado da sua planilha de custos, da qual só o código do anúncio e o custo são usados) e o percentual de imposto da conta.</p>
+    <p>Para calcular o lucro, o painel também guarda o que <b>você</b> informa nele: o custo de cada anúncio (digitado no painel, importado da sua planilha de custos, da qual só o código do anúncio e o custo são usados, ou sincronizado da extensão, se você ligar a sincronização) e o percentual de imposto da conta.</p>
     <p><b>Não guardamos dados dos compradores</b>: nome, apelido, documento, endereço, telefone e e-mail não são gravados, mesmo quando vêm na resposta do Mercado Livre.</p>
     <p>Você pode desconectar a qualquer momento no painel. Na hora, apagamos as vendas importadas e as chaves de acesso dessa conta e pedimos ao Mercado Livre que encerre a autorização; você também pode encerrá-la pelas configurações de segurança da sua conta no Mercado Livre. Se a assinatura acabar, a importação para; o que já foi importado fica guardado até você desconectar ou pedir a exclusão.</p>
 
