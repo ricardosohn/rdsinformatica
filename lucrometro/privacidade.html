@@ -26,7 +26,7 @@
     <h1>Política de privacidade do Lucrômetro</h1>
     <p class="updated">Atualizada em 23 de dezembro de 2026</p>
 
-    <p class="box"><b>Resumo:</b> o Lucrômetro calcula tudo no seu navegador. Ele não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios e não envia para lugar nenhum o que você vê no Mercado Livre. Só falamos com um servidor para validar a chave Pro.</p>
+    <p class="box"><b>Resumo:</b> a extensão calcula tudo no seu navegador. Ela não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios e não envia para lugar nenhum o que você vê no Mercado Livre; só fala com o nosso servidor para validar a chave Pro. Quem assina o Pro pode, se quiser, entrar no painel web e conectar a conta do Mercado Livre: aí importamos as suas vendas, só para leitura e sem dados dos compradores, para calcular o lucro de cada uma. Desconectar apaga tudo o que foi importado.</p>
 
     <h2>Quem é o responsável</h2>
     <p>O Lucrômetro é uma extensão para Google Chrome da <b>RDS Informática</b>, de Joinville (SC), que é a controladora dos dados descritos aqui. Contato para qualquer assunto de privacidade: <a href="mailto:suporte@rdsinformatica.com.br">suporte@rdsinformatica.com.br</a>.</p>
@@ -61,23 +61,38 @@
     </table>
     <p>O servidor de licenças roda na Cloudflare. Como qualquer serviço na internet, ela registra dados técnicos das requisições (como endereço IP e horário) em logs mantidos por poucos dias, usados para segurança e para corrigir erros.</p>
 
+    <h2>Painel web e conexão com o Mercado Livre (opcional, Pro)</h2>
+    <p>O painel fica no nosso servidor e só é usado por quem entra nele. Para entrar, você digita o e-mail da assinatura e recebe um link de acesso, que vale uma vez por 30 minutos. Ao entrar, o navegador recebe um cookie de sessão (<code>lc_session</code>), necessário para manter você conectado por até 30 dias; ele não serve para rastrear nem para publicidade. No servidor ficam a sua conta (o e-mail) e, das sessões e dos links de acesso, só uma versão embaralhada (hash), com as datas de criação e de validade.</p>
+    <p>Conectar a conta do Mercado Livre é opcional. Você autoriza na página do próprio Mercado Livre, que nos dá acesso <b>só de leitura</b>: o Lucrômetro não publica, não altera anúncios, não responde mensagens e não lê suas conversas com compradores. Da conexão guardamos o número e o apelido da sua conta do Mercado Livre e as chaves de acesso que ele nos entrega, criptografadas.</p>
+    <p>Com a conta conectada, importamos as vendas dos últimos 6 meses e, depois, as vendas novas e as que mudarem (por exemplo, canceladas ou devolvidas). De cada venda guardamos só o que entra na conta do lucro:</p>
+    <ul>
+      <li>número da venda e do carrinho, datas, situação e moeda;</li>
+      <li>valores: total dos itens, quanto foi pago e quanto foi devolvido;</li>
+      <li>itens: código do anúncio, título, variação, SKU, quantidade, preço, tarifa de venda e tipo de anúncio;</li>
+      <li>envio: o número e quanto você pagou de frete.</li>
+    </ul>
+    <p><b>Não guardamos dados dos compradores</b>: nome, apelido, documento, endereço, telefone e e-mail não são gravados, mesmo quando vêm na resposta do Mercado Livre.</p>
+    <p>Você pode desconectar a qualquer momento no painel. Na hora, apagamos as vendas importadas e as chaves de acesso dessa conta e pedimos ao Mercado Livre que encerre a autorização; você também pode encerrá-la pelas configurações de segurança da sua conta no Mercado Livre. Se a assinatura acabar, a importação para; o que já foi importado fica guardado até você desconectar ou pedir a exclusão.</p>
+
     <h2>Compra do Pro</h2>
     <p>O pagamento é feito pela <b>Kiwify</b>, que coleta e trata os dados de pagamento conforme a política de privacidade dela. Nós não recebemos dados de cartão. Quando a compra é aprovada, a Kiwify nos avisa e nós guardamos apenas <b>nome, e-mail e número do pedido</b>, junto com a chave gerada; o restante do aviso é descartado. A chave é enviada para o seu e-mail pelo <b>Resend</b>, serviço de envio de e-mails.</p>
     <p>No servidor, cada chave fica registrada com: o e-mail e o nome da compra, o número do pedido, o plano, a situação (ativa ou cancelada), as datas de criação e de envio por e-mail e, para cada navegador ativado, o identificador aleatório da instalação com a data do primeiro e do último uso.</p>
 
     <h2>Base legal e finalidade</h2>
-    <p>Tratamos esses dados para cumprir o contrato de licença que você aceitou ao comprar (Lei 13.709/2018, LGPD, art. 7º, V): entregar a chave, validá-la, aplicar o limite de navegadores, reenviá-la quando você pede e cancelá-la em caso de reembolso ou contestação do pagamento. Não vendemos, alugamos nem compartilhamos seus dados para publicidade.</p>
+    <p>Tratamos esses dados para cumprir o contrato de licença que você aceitou ao comprar (Lei 13.709/2018, LGPD, art. 7º, V): entregar a chave, validá-la, aplicar o limite de navegadores, reenviá-la quando você pede e cancelá-la em caso de reembolso ou contestação do pagamento. As vendas importadas do Mercado Livre servem só para mostrar a você, no painel, o lucro das suas vendas. Não vendemos, alugamos nem compartilhamos seus dados para publicidade.</p>
 
     <h2>Com quem os dados são compartilhados</h2>
     <ul>
-      <li><b>Cloudflare</b>: hospedagem do servidor de licenças e do banco de dados;</li>
+      <li><b>Cloudflare</b>: hospedagem do servidor de licenças, do painel e dos bancos de dados (inclusive o das vendas importadas);</li>
       <li><b>Resend</b>: envio do e-mail com a chave;</li>
-      <li><b>Kiwify</b>: processamento do pagamento (ela é quem nos envia os dados da compra).</li>
+      <li><b>Kiwify</b>: processamento do pagamento (ela é quem nos envia os dados da compra);</li>
+      <li><b>Mercado Livre</b>: se você conectar a conta, é de onde lemos as suas vendas. Não enviamos a ele nada além do pedido de leitura.</li>
     </ul>
     <p>Cloudflare e Resend podem processar dados fora do Brasil, com as salvaguardas previstas no art. 33 da LGPD.</p>
 
     <h2>Por quanto tempo guardamos</h2>
     <p>Enquanto a licença existir. Se você pedir a exclusão, apagamos os dados da licença em até 15 dias, exceto o que a lei nos obrigar a manter. Pedir a exclusão encerra a licença, porque ela depende desses dados para ser validada.</p>
+    <p>As vendas importadas do Mercado Livre e as chaves de acesso ficam enquanto a conta estiver conectada e são apagadas na hora em que você desconecta. A conta do painel e as sessões seguem a licença; sessões e links de acesso vencidos não dão mais acesso a nada.</p>
 
     <h2>Seus direitos</h2>
     <p>Pela LGPD (art. 18), você pode pedir a qualquer momento: confirmação de que tratamos seus dados, acesso a eles, correção, exclusão, informação sobre compartilhamento e portabilidade. Escreva para <a href="mailto:suporte@rdsinformatica.com.br">suporte@rdsinformatica.com.br</a> a partir do e-mail da compra. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
