@@ -85,7 +85,7 @@
     <p>Quando o teste acaba, a extensão volta ao plano grátis e a importação para. Se você não assinar com o mesmo e-mail, <b>30 dias depois do fim do teste</b> desconectamos as contas do Mercado Livre ligadas a esse e-mail e apagamos as vendas importadas, os custos, o imposto e as despesas informados no painel, como no botão Desconectar. Se o e-mail já teve uma assinatura, valem as regras da assinatura.</p>
 
     <h2>Compra do Pro</h2>
-    <p>O pagamento é feito pela <b>Kiwify</b>, que coleta e trata os dados de pagamento conforme a política de privacidade dela. Nós não recebemos dados de cartão. Quando a compra é aprovada, a Kiwify nos avisa e nós guardamos apenas <b>nome, e-mail e número do pedido</b>, junto com a chave gerada; o restante do aviso é descartado. A chave é enviada para o seu e-mail pelo <b>Resend</b>, serviço de envio de e-mails.</p>
+    <p>O pagamento é feito pela <b>Kiwify</b>, que coleta e trata os dados de pagamento conforme a política de privacidade dela. Nós não recebemos dados de cartão. Quando a compra é aprovada, a Kiwify nos avisa e nós guardamos apenas <b>nome, e-mail e número do pedido</b>, junto com a chave gerada; o restante do aviso é descartado. A chave é enviada para o seu e-mail pela <b>Cloudflare</b>, que também hospeda o servidor; se o envio por ela falhar, o mesmo e-mail sai pelo <b>Resend</b>, outro serviço de envio de e-mails.</p>
     <p>No servidor, cada chave fica registrada com: o e-mail e o nome da compra, o número do pedido, o plano (mensal ou anual) e o nível (Pro ou Pro+), a situação (ativa ou cancelada), as datas de criação e de envio por e-mail e, para cada navegador ativado, o identificador aleatório da instalação com a data do primeiro e do último uso.</p>
 
     <h2>Base legal e finalidade</h2>
@@ -93,8 +93,8 @@
 
     <h2>Com quem os dados são compartilhados</h2>
     <ul>
-      <li><b>Cloudflare</b>: hospedagem do servidor de licenças, do painel e dos bancos de dados (inclusive o das vendas importadas);</li>
-      <li><b>Resend</b>: envio dos e-mails (a chave, o link de acesso ao painel, o aviso de limite do plano e os avisos do teste);</li>
+      <li><b>Cloudflare</b>: hospedagem do servidor de licenças, do painel e dos bancos de dados (inclusive o das vendas importadas) e envio dos e-mails (a chave, o link de acesso ao painel, o aviso de limite do plano e os avisos do teste);</li>
+      <li><b>Resend</b>: envio dos mesmos e-mails quando o envio pela Cloudflare falha;</li>
       <li><b>Kiwify</b>: processamento do pagamento (ela é quem nos envia os dados da compra);</li>
       <li><b>Mercado Livre</b>: se você conectar a conta, é de onde lemos as suas vendas. Não enviamos a ele nada além do pedido de leitura.</li>
     </ul>
