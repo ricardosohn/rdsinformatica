@@ -26,7 +26,7 @@
     <h1>Política de privacidade do Lucrômetro</h1>
     <p class="updated">Atualizada em 26 de dezembro de 2026</p>
 
-    <p class="box"><b>Resumo:</b> a extensão calcula tudo no seu navegador. Ela não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios e não envia para lugar nenhum o que você vê no Mercado Livre; só fala com o nosso servidor para validar a chave Pro, para pedir o teste de 7 dias (com o e-mail que você digitar) e, se você ligar, para sincronizar os custos dos anúncios com o painel. Quem assina ou testa o Pro pode, se quiser, entrar no painel web e conectar a conta do Mercado Livre: aí importamos as suas vendas, só para leitura e sem dados dos compradores, para calcular o lucro de cada uma. Desconectar apaga tudo o que foi importado. No teste, se você não assinar, apagamos as vendas importadas 30 dias depois do fim.</p>
+    <p class="box"><b>Resumo:</b> a extensão calcula tudo no seu navegador. Ela não pede login, não acessa sua conta de vendedor, não usa ferramentas de análise ou anúncios, não roda nas páginas de login, de conta e de pagamento do Mercado Livre e não envia o que você vê nas páginas; só fala com o nosso servidor para validar a chave Pro, para pedir o teste de 7 dias ou reenviar a chave (com o e-mail que você digitar) e, se você ligar, para sincronizar com o painel os custos que você informou. Nesse caso vão todos os custos, com o código de cada anúncio, e o servidor descarta na chegada os de anúncios que não aparecem nas suas vendas (os de concorrentes, por exemplo). Quem assina ou testa o Pro pode, se quiser, entrar no painel web e conectar a conta do Mercado Livre: aí importamos as suas vendas, só para leitura e sem dados dos compradores, para calcular o lucro de cada uma. Desconectar apaga tudo o que foi importado. No teste, se você não assinar, apagamos as vendas importadas 30 dias depois do fim.</p>
 
     <h2>Quem é o responsável</h2>
     <p>O Lucrômetro é uma extensão para Google Chrome da <b>RDS Informática</b>, de Joinville (SC), que é a controladora dos dados descritos aqui. Contato para qualquer assunto de privacidade: <a href="mailto:suporte@rdsinformatica.com.br">suporte@rdsinformatica.com.br</a>.</p>
@@ -34,34 +34,36 @@
 
     <h2>O que a extensão lê</h2>
     <p>A extensão só funciona em páginas de <code>mercadolivre.com.br</code>. Na página que você abriu, ela lê informações públicas dos anúncios exibidos (título, preço, frete, selo Full, se é patrocinado, link e código do anúncio) para montar a calculadora, o resumo da busca e o arquivo CSV. Essa leitura acontece no seu computador; o resultado não sai dele, exceto quando <b>você</b> baixa o CSV.</p>
+    <p>A extensão não roda nas páginas de login, de cadastro, de conta (Minha conta), de autorização de aplicativos, de carrinho e de pagamento do Mercado Livre: ali ela não tem nada a fazer, e essas páginas têm dados pessoais e de pagamento.</p>
 
     <h2>O que fica salvo no seu navegador</h2>
     <p>No armazenamento local da extensão (<code>chrome.storage.local</code>), que só existe no seu Chrome:</p>
     <ul>
       <li>contadores do plano grátis do dia (quantas exportações e quais anúncios usaram a calculadora);</li>
       <li>seus padrões da calculadora (tipo de anúncio, comissões, imposto, ACOS e margem desejada) e a sua reputação de vendedor, que você informa;</li>
-      <li>o que você digitou na calculadora ou importou da sua planilha para cada anúncio (custo, peso, medidas da caixa, tipo, comissões, envio e desconto simulado), para preencher de novo quando você voltar a ele, e as comissões que você informou para cada categoria do Mercado Livre. A planilha importada é lida no seu navegador e não é enviada para lugar nenhum;</li>
+      <li>o que você digitou na calculadora ou importou da sua planilha para cada anúncio (custo, peso, medidas da caixa, tipo, comissões, envio e desconto simulado), para preencher de novo quando você voltar a ele, e as comissões que você informou para cada categoria do Mercado Livre. A planilha importada é lida no seu navegador; o arquivo não é enviado (os custos só vão para o servidor se você ligar a sincronização com o painel, veja abaixo);</li>
       <li>o que você digitou no Raio-X da busca (custo, peso, comissão, imposto e Ads);</li>
-      <li>os preços que você viu nas buscas (código do anúncio, preço, condição como "no Pix" e data), para avisar quando um anúncio mudou de preço desde a sua última visita. São no máximo 1.500 anúncios e 20 mudanças de preço por anúncio; os vistos há mais tempo são descartados primeiro;</li>
+      <li>os preços que você viu nas buscas (código do anúncio, preço, condição como "no Pix" e data), para avisar quando um anúncio mudou de preço desde a sua última visita. São no máximo 1.500 anúncios e 20 mudanças de preço por anúncio; os vistos há mais tempo são descartados primeiro. Nas janelas anônimas, esse histórico não é gravado;</li>
       <li>se você deixou abertas ou fechadas as seções "Taxas e metas" e "Mais números" da calculadora;</li>
-      <li>a chave Pro, se você ativou uma, e o resultado da última validação;</li>
-      <li>um identificador aleatório desta instalação, que não tem relação com você nem com o seu computador.</li>
+      <li>a chave Pro, se você ativou uma, e o resultado da última validação (e, se o servidor não respondeu, quando tentar de novo);</li>
+      <li>se a sincronização com o painel está ligada e o resultado da última;</li>
+      <li>um identificador aleatório desta instalação. Ele não é tirado de nada do seu computador, mas vai para o servidor com a chave e com o pedido do teste, e lá fica ligado à licença e ao seu e-mail (veja abaixo).</li>
     </ul>
-    <p>Nada disso é enviado para o nosso servidor nem para terceiros. Desinstalar a extensão apaga tudo.</p>
+    <p>Os custos só saem do navegador se você ligar a sincronização com o painel: aí vão os de todos os anúncios em que você informou um custo, inclusive os de concorrentes, e o servidor descarta na chegada os de anúncios que não aparecem nas suas vendas. Fora isso e o que está na tabela abaixo, nada desta lista é enviado para o nosso servidor nem para terceiros. Desinstalar a extensão apaga tudo o que fica no navegador.</p>
 
     <h2>O que vai para o nosso servidor</h2>
     <p>Só há comunicação externa nestes casos:</p>
     <table>
       <thead><tr><th>Quando</th><th>O que é enviado</th><th>Para quê</th></tr></thead>
       <tbody>
-        <tr><td>Você ativa a chave Pro, e a cada poucos dias depois disso</td><td>A chave e o identificador aleatório da instalação</td><td>Confirmar que a chave é válida e limitar o uso a 3 navegadores</td></tr>
+        <tr><td>Você ativa a chave Pro; depois, quando você abre o navegador ou uma página do Mercado Livre, se a última validação foi há mais de 3 dias (ou há mais de 6 horas, com a assinatura perto de vencer ou vencida). Se o servidor não responde, a extensão espera 1 hora para tentar de novo, e o dobro a cada falha seguida, até 6 horas</td><td>A chave e o identificador aleatório da instalação</td><td>Confirmar que a chave é válida e limitar o uso a 3 navegadores</td></tr>
         <tr><td>Você clica em “Remover licença deste navegador”</td><td>A chave e o identificador da instalação</td><td>Liberar a vaga desse navegador</td></tr>
         <tr><td>Você usa “Perdeu a chave?”</td><td>O e-mail que você digitou</td><td>Reenviar a chave para esse e-mail, se houver uma compra com ele</td></tr>
         <tr><td>Você pede “Testar o Pro por 7 dias”</td><td>O e-mail que você digitou e o identificador aleatório da instalação</td><td>Mandar a chave do teste para esse e-mail e permitir um teste só por pessoa e por navegador (veja <a href="#teste">Teste de 7 dias</a>)</td></tr>
-        <tr><td>Você liga “Sincronizar custos com o painel” na Planilha de custos (Pro, opcional); depois, quando um custo muda, a cada 6 horas e quando você clica em “Sincronizar agora”</td><td>A chave, o identificador da instalação e, de cada anúncio em que você informou um custo, o código do anúncio, o custo e quando ele foi informado</td><td>Levar os seus custos para o painel e trazer os do painel para a calculadora. O servidor só guarda os custos de anúncios que aparecem nas vendas importadas da sua conta do Mercado Livre e descarta os outros (por exemplo, de concorrentes)</td></tr>
+        <tr><td>Você liga “Sincronizar custos com o painel” na Planilha de custos (Pro, opcional); depois, 15 segundos depois que um custo muda, quando você clica em “Sincronizar agora” e, se a última foi há mais de 6 horas, quando você abre o navegador ou a chave é validada de novo</td><td>A chave, o identificador da instalação e, de cada anúncio em que você informou um custo (inclusive de concorrentes), o código do anúncio, o custo e quando ele foi informado</td><td>Levar os seus custos para o painel e trazer os do painel para a calculadora. O servidor só guarda os custos de anúncios que aparecem nas vendas importadas da sua conta do Mercado Livre e descarta os outros (por exemplo, de concorrentes)</td></tr>
       </tbody>
     </table>
-    <p>O servidor de licenças roda na Cloudflare. Como qualquer serviço na internet, ela registra dados técnicos das requisições (como endereço IP e horário) em logs mantidos por poucos dias, usados para segurança e para corrigir erros.</p>
+    <p>O servidor de licenças roda na Cloudflare. Como qualquer serviço na internet, ela registra dados técnicos das requisições (como endereço IP, horário e o endereço pedido) e as mensagens de erro do servidor em logs mantidos por até alguns dias, usados para segurança e para corrigir erros.</p>
 
     <h2>Painel web e conexão com o Mercado Livre (opcional, Pro)</h2>
     <p>O painel fica no nosso servidor e só é usado por quem entra nele. Para entrar, você digita o e-mail da assinatura ou do teste e recebe um link de acesso, que vale uma vez por 30 minutos. Ao entrar, o navegador recebe um cookie de sessão (<code>lc_session</code>), necessário para manter você conectado por até 30 dias; ele não serve para rastrear nem para publicidade. No servidor ficam a sua conta (o e-mail) e, das sessões e dos links de acesso, só uma versão embaralhada (hash), com as datas de criação e de validade.</p>
