@@ -209,6 +209,15 @@ a:hover {
   color: #1a2e05;
   background: #bef264;
 }
+.btn.outline {
+  color: var(--lc);
+  background: transparent;
+  border-color: var(--lc);
+}
+.btn.outline:hover {
+  color: #fff;
+  background: var(--lc);
+}
 .btn.disabled {
   pointer-events: none;
   opacity: 0.75;
@@ -524,10 +533,22 @@ h3 {
   max-width: 1080px;
 }
 .plan {
+  display: flex;
+  flex-direction: column;
   padding: 28px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: #fff;
+}
+/* O botão fica no pé do cartão, alinhado entre os planos. */
+.plan .cta {
+  margin-top: auto;
+  padding-top: 22px;
+}
+.plan .cta p {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--muted);
 }
 .plan.pro {
   border: 2px solid var(--lc);
